@@ -10,9 +10,19 @@ body {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     min-height: 100vh;
     display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
+    flex-direction: column; /* จัดองค์ประกอบจากบนลงล่าง */
+    justify-content: flex-start; /* เริ่มต้นจากด้านบน */
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวนอน */
+    padding: 50px 20px; /* เพิ่ม Padding ด้านบนให้ดูโปร่งขึ้น */
+}
+
+h1 {
+    color: white;
+    margin-bottom: 30px; /* ระยะห่างระหว่างหัวข้อกับกล่อง To-Do */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* เพิ่มเงาให้ดูมีมิติบนพื้นหลัง Gradient */
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-align: center;
 }
 
 /* กล่องหลักของ To-Do List */
